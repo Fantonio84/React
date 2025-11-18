@@ -1,4 +1,4 @@
-export function Destaque() {
+export default function Destaque() {
     return (
         <section className="destaque" id="destaque">
             <div className="container destaque__conteudo">
